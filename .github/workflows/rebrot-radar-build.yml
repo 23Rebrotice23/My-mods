@@ -23,5 +23,5 @@ jobs:
           gradle -p "$RUNNER_TEMP/rebrot-radar/VIGIL-60" build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: Rebrot-Radar-1.2.0
-          path: ${{ runner.temp }}/rebrot-radar/VIGIL-60/build/libs/Rebrot-Radar-1.2.0.jar
+          name: Rebrot-Radar-jar
+          path: ${{ runner.temp }}/rebrot-radar/VIGIL-60/build/libs/Rebrot-Radar-1.1.0.jar
