@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.rebrot.attributeswap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerInteractionManagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

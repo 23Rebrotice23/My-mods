@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rebrot_attribute_swap",
+  "version": "${version}",
+  "name": "Rebrot Attribute Swap",
+  "description": "Uses the mace in hotbar slot 9 for attacks started with a spear in slot 8.",
+  "authors": ["Rebrotice"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rebrot.attributeswap.AttributeSwapMod"]
+  },
+  "mixins": ["attribute-swap.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
