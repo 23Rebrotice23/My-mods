@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab_top",
+ "textures": {
+  "bottom": "btr:block/pale_stone",
+  "top": "btr:block/pale_stone",
+  "side": "btr:block/pale_stone"
+ }
+}

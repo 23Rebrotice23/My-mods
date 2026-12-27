@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GGG",
+  "CRC",
+  "CCC"
+ ],
+ "key": {
+  "G": "minecraft:glass",
+  "R": "minecraft:redstone",
+  "C": "minecraft:cobblestone"
+ },
+ "result": {
+  "id": "btr:weather_sensor",
+  "count": 1
+ }
+}

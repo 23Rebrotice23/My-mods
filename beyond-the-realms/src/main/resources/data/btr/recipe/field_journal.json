@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:book",
+  "btr:mosslight_bloom"
+ ],
+ "result": {
+  "id": "btr:field_journal",
+  "count": 1
+ }
+}

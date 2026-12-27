@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " S ",
+  "SGS",
+  " S "
+ ],
+ "key": {
+  "S": "btr:astral_shard",
+  "G": "minecraft:glowstone"
+ },
+ "result": {
+  "id": "btr:astral_lamp",
+  "count": 1
+ }
+}

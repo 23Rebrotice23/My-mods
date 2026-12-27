@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "btr:block/pale_stone_slab"
+  },
+  "type=top": {
+   "model": "btr:block/pale_stone_slab_top"
+  },
+  "type=double": {
+   "model": "btr:block/pale_stone"
+  }
+ }
+}

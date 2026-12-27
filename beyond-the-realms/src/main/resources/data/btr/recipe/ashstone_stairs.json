@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": "btr:ashstone"
+ },
+ "result": {
+  "id": "btr:ashstone_stairs",
+  "count": 4
+ }
+}

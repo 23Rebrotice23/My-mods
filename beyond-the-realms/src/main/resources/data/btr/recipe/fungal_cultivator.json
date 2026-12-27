@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AA",
+  " S",
+  " S"
+ ],
+ "key": {
+  "A": "btr:ashstone",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "btr:fungal_cultivator",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": "btr:pale_stone"
+ },
+ "result": {
+  "id": "btr:pale_stone_stairs",
+  "count": 4
+ }
+}

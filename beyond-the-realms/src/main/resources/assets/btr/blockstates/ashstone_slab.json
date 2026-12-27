@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "btr:block/ashstone_slab"
+  },
+  "type=top": {
+   "model": "btr:block/ashstone_slab_top"
+  },
+  "type=double": {
+   "model": "btr:block/ashstone"
+  }
+ }
+}

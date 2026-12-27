@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "powered=false": {
+   "model": "btr:block/weather_sensor"
+  },
+  "powered=true": {
+   "model": "btr:block/weather_sensor"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+name: Build Beyond the Realms
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "beyond-the-realms/**"
+      - "beyond-the-realms-0.2.0-source.zip"
+      - ".github/workflows/beyond-the-realms-build.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.2.1"
+      - name: Build mod jar
+        run: gradle -p beyond-the-realms build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Beyond-the-Realms-0.2.0
+          path: beyond-the-realms/build/libs/beyond-the-realms-0.2.0.jar

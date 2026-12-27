@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CQ",
+  "QC"
+ ],
+ "key": {
+  "C": "minecraft:cobblestone",
+  "Q": "minecraft:calcite"
+ },
+ "result": {
+  "id": "btr:pale_stone",
+  "count": 4
+ }
+}

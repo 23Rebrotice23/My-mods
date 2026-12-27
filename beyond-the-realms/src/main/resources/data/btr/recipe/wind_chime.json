@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "C C",
+  "A A"
+ ],
+ "key": {
+  "S": "minecraft:stick",
+  "C": "minecraft:copper_ingot",
+  "A": "minecraft:amethyst_shard"
+ },
+ "result": {
+  "id": "btr:wind_chime",
+  "count": 1
+ }
+}

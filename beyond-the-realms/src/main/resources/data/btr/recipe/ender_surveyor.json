@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " S ",
+  "SCS",
+  " S "
+ ],
+ "key": {
+  "S": "btr:astral_shard",
+  "C": "minecraft:compass"
+ },
+ "result": {
+  "id": "btr:ender_surveyor",
+  "count": 1
+ }
+}

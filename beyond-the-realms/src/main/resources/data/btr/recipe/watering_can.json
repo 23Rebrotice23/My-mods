@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C  ",
+  "CCC",
+  " C "
+ ],
+ "key": {
+  "C": "minecraft:copper_ingot"
+ },
+ "result": {
+  "id": "btr:watering_can",
+  "count": 1
+ }
+}

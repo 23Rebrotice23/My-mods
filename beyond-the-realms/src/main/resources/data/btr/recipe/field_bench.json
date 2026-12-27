@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CC",
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "C": "minecraft:copper_ingot",
+  "P": "#minecraft:planks"
+ },
+ "result": {
+  "id": "btr:field_bench",
+  "count": 1
+ }
+}

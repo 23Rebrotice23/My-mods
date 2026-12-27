@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "btr",
+  "version": "0.2.0",
+  "name": "Beyond the Realms",
+  "description": "Fan-made vanilla-style expansion for the Overworld, Nether and End.",
+  "environment": "*",
+  "mixins": ["btr.mixins.json"],
+  "entrypoints": {
+    "main": ["com.btr.BeyondTheRealms"],
+    "client": ["com.btr.client.BeyondTheRealmsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

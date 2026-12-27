@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": "minecraft:paper",
+  "C": "minecraft:copper_ingot"
+ },
+ "result": {
+  "id": "btr:cave_mapper",
+  "count": 1
+ }
+}
